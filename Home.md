@@ -23,6 +23,10 @@ Welcome to a BSU CS 690 Final Project: A Day in Life of Daniel.  Here you will f
 
 ## Use Cases
 
-- UC.1: Placeholder
-- UC.2: Placeholder
-- UC.3: Placeholder
+- UC.1: Add a to-do item (`entry`)
+- UC.2: Add a reminder to an `entry`
+- UC.3: View the registered `entries`(description, priority, status, due-date/reminder)
+   - Sort options: by priority, due-date, date-registered, alphabetically
+- UC.4: Update an `entry`'s property (description, priority, status, due-date/reminder)
+- UC.5: Remove an `entry`
+- UC.6: Purge all `completed` `entries`
