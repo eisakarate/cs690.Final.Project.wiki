@@ -21,8 +21,7 @@ Welcome to a BSU CS 690 Final Project: A Day in Life of Daniel.  Here you will f
 
 - BSR.1: Daniel needs a task tracking with a reminder mechanism.
 
-> “If I could track everything and set reminders, I’d feel a lot more in control,”
-> Daniel
+> “If I could track everything and set reminders, I’d feel a lot more in control,” - Daniel
 
 ## Use Cases
 
