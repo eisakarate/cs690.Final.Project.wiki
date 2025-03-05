@@ -21,7 +21,7 @@ The use case and functional requirements will be limited to development tasks th
 
 ## Business Requirement
 
-- BSR.1: Daniel needs a task tracking with a reminder mechanism.
+- BR.1: Daniel needs a task tracking with a reminder mechanism.
 
 > “If I could track everything and set reminders, I’d feel a lot more in control,” - Daniel
 
