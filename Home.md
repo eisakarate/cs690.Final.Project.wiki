@@ -62,4 +62,4 @@ The use case and functional requirements will be limited to development tasks th
   - [FR.16: User can see their own Entries only.](https://github.com/eisakarate/cs690.Final.Project/issues/16)
   - [NFR.6: User privacy should be maintained.](https://github.com/eisakarate/cs690.Final.Project/issues/27)
 
-Capturing data for non-repudiation would be helpful however that is out-of-scope of this project.
+_Note for future development: Capturing data for non-repudiation would be helpful however that is out-of-scope of this project._
