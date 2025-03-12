@@ -37,7 +37,7 @@ The use case and functional requirements will be limited to development tasks th
   - [FR.6: Each entry will be assigned an Entry Id number](https://github.com/eisakarate/cs690.Final.Project/issues/6)
   - [FR.9: Entry status options are: New (Default), In-Progress, and Done](https://github.com/eisakarate/cs690.Final.Project/issues/9)
   - [FR.17: Entry list will be stored using a users' login name (e.g., [username]_todos.txt)](https://github.com/eisakarate/cs690.Final.Project/issues/17)
-  - [FR.18: Entry will consist of ID, Title, Status, Due Date and Time, and Description](https://github.com/eisakarate/cs690.Final.Project/issues/18)
+  - [FR.18: FR.18: Entry will consist of ID, Title, Status, Due Date and Time, Description, Project, Material](https://github.com/eisakarate/cs690.Final.Project/issues/18)
   - [FR.21: Duplicate Titles are not allowed](https://github.com/eisakarate/cs690.Final.Project/issues/21)
   - [NFR.3: Application should take as many items are the users need](https://github.com/eisakarate/cs690.Final.Project/issues/24)
 - UC.3: View the registered `entries`(description, priority, status, due-date/reminder)
