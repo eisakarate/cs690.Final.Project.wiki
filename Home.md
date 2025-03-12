@@ -68,5 +68,3 @@ _Note for future development: Capturing data for non-repudiation would be helpfu
 
 1. Use dotnet version 8 
 2. Produce a console project as the user interface.
-
-## Prototype
