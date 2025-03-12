@@ -32,7 +32,7 @@ The use case and functional requirements will be limited to development tasks th
   - [FR.5: Registered entries will be loaded when a user logs in](https://github.com/eisakarate/cs690.Final.Project/issues/5)
   - [NFR.6: User privacy should be maintained.](https://github.com/eisakarate/cs690.Final.Project/issues/27)
 - UC.2: Add a to-do item (`entry`)
-  - [FR.2: User can add a new Eentry](https://github.com/eisakarate/cs690.Final.Project/issues/2)
+  - [FR.2: User can add a new Entry](https://github.com/eisakarate/cs690.Final.Project/issues/2)
   - [FR.4: Application will store the registered Entries in a text-file](https://github.com/eisakarate/cs690.Final.Project/issues/4)
   - [FR.6: Each entry will be assigned an Entry Id number](https://github.com/eisakarate/cs690.Final.Project/issues/6)
   - [FR.9: Entry status options are: New (Default), In-Progress, and Done](https://github.com/eisakarate/cs690.Final.Project/issues/9)
