@@ -1,4 +1,4 @@
-# Activity Diagram for each Use Case
+Activity Diagram for each Use Case can be found here.
 
 ## UC.1: User will login 
 
