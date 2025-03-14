@@ -1,3 +1,1 @@
-# Domain Model 
-
-Will get added here
+Domain Model will get added here.
