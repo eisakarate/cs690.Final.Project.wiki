@@ -2,6 +2,10 @@ Activity Diagram for each Use Case can be found here.
 
 ## UC.1: User will login 
 
+_Figure 1. Activity Diagram for "UC.1: User wil login"_
+
+![UC.1 Activity Digram](https://github.com/user-attachments/assets/cfa2af6c-0121-4755-b26b-722f117ac7a6)
+
 ## UC.2: Add a to-do item (`Entry`) 
 
 ## UC.3: View the registered `Entries` (description, priority, status, due-date/reminder) 
