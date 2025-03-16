@@ -12,6 +12,8 @@ _Figure 1. Activity Diagram for "UC.1: User wil login"_
 
 ## UC.3: View the registered `Entries` (description, priority, status, due-date/reminder) 
 
+![UC.3: Activity Diagram](https://github.com/user-attachments/assets/5a7732d0-1e6a-429f-8440-c26d7b43f2ec)
+
 ## UC.4: Update an `Entry's` property (description, priority, status, due-date/reminder) 
 
 ## UC.5: Remove an `Entry`
