@@ -8,6 +8,8 @@ _Figure 1. Activity Diagram for "UC.1: User wil login"_
 
 ## UC.2: Add a to-do item (`Entry`) 
 
+![UC.2 Activity Diagram](https://github.com/user-attachments/assets/f47a3f50-061f-40d4-b3be-181da01dbfa3)
+
 ## UC.3: View the registered `Entries` (description, priority, status, due-date/reminder) 
 
 ## UC.4: Update an `Entry's` property (description, priority, status, due-date/reminder) 
