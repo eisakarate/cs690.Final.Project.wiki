@@ -18,7 +18,7 @@ _Figure 1. Activity Diagram for "UC.1: User wil login"_
 
 * Title cannot be updated (it is the uniqueness key).
 
-![UC.4: Activity Diagram](https://github.com/user-attachments/assets/5e0502e9-22b9-4d05-bacf-6c3e6cc5d599)
+![UC.4: Activity Diagram](https://github.com/user-attachments/assets/0e6207f2-7b1c-4224-8bd4-ebb3719d26ab)
 
 ## UC.5: Remove an `Entry`
 
