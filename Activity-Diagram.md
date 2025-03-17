@@ -18,9 +18,9 @@ _Figure 1. Activity Diagram for "UC.1: User wil login"_
 
 ![UC.4: Activity Diagram](https://github.com/user-attachments/assets/f6360fe0-eea0-4096-a72f-692c391a4a1d)
 
-![UC.4: Activity Diagram](https://github.com/user-attachments/assets/f464bfdc-61c9-4caf-b0db-10b76ef4294a)
-
 ## UC.5: Remove an `Entry`
+
+![UC.5: Activity Diagram](https://github.com/user-attachments/assets/b5151b2f-50c6-4385-a75f-ac27ab86f797)
 
 ## UC.6: Purge all `Done` `Entries`
 
