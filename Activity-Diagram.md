@@ -29,3 +29,5 @@ _Figure 1. Activity Diagram for "UC.1: User wil login"_
 ![UC.6: Activity Diagram](https://github.com/user-attachments/assets/90a74c23-47f1-4efc-8322-ae7ac9a1fa99)
 
 ## UC.7: More than one user can use it 
+
+![UC.7: Activity Diagram](https://github.com/user-attachments/assets/f04b082b-9dc4-41f7-8ca0-67c00c168e65)
