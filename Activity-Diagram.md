@@ -12,7 +12,7 @@ _Figure 1. Activity Diagram for "UC.1: User wil login"_
 
 ## UC.3: View the registered `Entries` (Title, Status, Due Date and Time, Description, Project, Material) 
 
-![UC.3: Activity Diagram](https://github.com/user-attachments/assets/1d046c3a-39af-4ec4-8773-1606c12260ca)
+![UC.3: Activity Diagram](https://github.com/user-attachments/assets/54f8e6fc-b0aa-43a7-bacb-f50846fe1d78)
 
 ## UC.4: Update an `Entry's` property (Status, Due Date and Time, Description, Project, Material) 
 
