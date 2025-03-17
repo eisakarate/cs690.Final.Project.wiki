@@ -54,10 +54,6 @@ UI Design for CLI-based UI.
    1. `$ Enter an Entry Id: _`
    2. Full detail of the Entry is displayed on screen
    3. Select an attribute to update:
-      1. Select > `Update Title`
-           1. `$ Enter new title: _`
-           2. Save data
-           3. Return to (`3.iii.b`)
       2. Select > `Flag as In-Progress`
          1. Save data
          2. Return to (`3.iii.b`)
