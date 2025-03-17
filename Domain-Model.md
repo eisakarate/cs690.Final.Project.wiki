@@ -13,3 +13,10 @@ The application will have just one instance of the `User` class, per session.  T
 ### Class: `TaskEntry`
 
 Each user will have one or more `TaskEntry` item associated with them.  It should be noted that `EntryId` is auto-assigned by the application.
+
+The following properties are autocalculated:
+
+- `bool IsCompleted`: based on if `status` is `Completed`.
+   - Purpose of this property: This is more modular than re-writing the full `if` statement.  Code will be easier to read too.
+- `bool IsOverdue`: based on Today's date/time and `DueDate` property.
+   - Purpose of this property: This is more modular than re-writing the full `if` statement.  Code will be easier to read too.
