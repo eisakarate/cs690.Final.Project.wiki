@@ -10,7 +10,9 @@ _Figure 1. Activity Diagram for "UC.1: User wil login"_
 
 ![UC.2 Activity Diagram](https://github.com/user-attachments/assets/fc37dd07-dc3a-4755-b6ed-812b47cc2ad9)
 
-## UC.3: View the registered `Entries` (description, priority, status, due-date/reminder) 
+## UC.3: View the registered `Entries` (Status, Due Date and Time, Description, Project, Material) 
+
+* Title cannot be updated, as it is used as a unique key.
 
 ![UC.3: Activity Diagram](https://github.com/user-attachments/assets/1d046c3a-39af-4ec4-8773-1606c12260ca)
 
