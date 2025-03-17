@@ -15,6 +15,8 @@ The application will have just one instance of the `User` class, per session.  T
 Each user will have one or more `TaskEntry` item associated with them.  It should be noted that `EntryId` is auto-assigned by the application.
 
 > IMPORTANT: `Title` will be set as read-only, can only be set during instantiation.  This is because of [FR.21: Duplicate Titles are not allowed ](https://github.com/eisakarate/cs690.Final.Project/issues/21)
+>
+> Users could update the underlying text-file manually.  This will result in the application being unable to load their data.
 
 The following properties are autocalculated:
 
