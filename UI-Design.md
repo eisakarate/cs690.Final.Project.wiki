@@ -54,32 +54,29 @@ UI Design for CLI-based UI.
    1. `$ Enter an Entry Id: _`
    2. Full detail of the Entry is displayed on screen
    3. Select an attribute to update:
-      2. Select > `Flag as In-Progress`
+      1. Select > `Flag as In-Progress`
          1. Save data
          2. Return to (`3.iii.b`)
-      3. Select > `Flag as Done`
+      2. Select > `Flag as Done`
          1. Save data
          2. Return to (`3.iii.b`)
-      4. Select > `Update Due Date`
+      3. Select > `Update Due Date`
          1. `$ Enter new title: _`
          2. Save data
          3. Return to (`3.iii.b`)
-      5. Select > `Update Description`
+      4. Select > `Update Description`
          1. `$ Enter new Description: _`
          2. Save data
          3. Return to (`3.iii.b`)
-      6. Select > `Update Project`
+      5. Select > `Update Project`
          1. `$ Enter new Project: _`
          2. Save data
          3. Return to (`3.iii.b`)
-      7. Select > `Update Material List`
+      6. Select > `Update Material List`
          1. `$ Enter new Material List: _`
          2. Save data
          3. Return to (`3.iii.b`)
-      8. Select > `Delete`
-         1. Remove entry
-         2. Return to (`3.iii.b`)
-      9. Select > `Exit`
+      7. Select > `Done`
          1. Return to `3.ii`
 4. Select > `Delete Task`
    1. `$ Enter an Entry Id: _`
