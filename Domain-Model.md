@@ -4,7 +4,7 @@ This project will create two classes: `User` and `TaskEntry`:
 
 _Figure: Domain Model for `User` and `TaskEntry` classes_
 
-![Domain Model of `User` and `TaskEntry` Classes](https://github.com/user-attachments/assets/49c024cc-d1d8-4990-87e9-b8349f7065f4)
+![Domain Model of `User` and `TaskEntry` Classes](https://github.com/user-attachments/assets/f5a69da8-4980-4b3c-9e3e-774fd752e948)
 
 ### Class: `User`
 
