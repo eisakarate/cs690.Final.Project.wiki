@@ -54,7 +54,7 @@ User: Select > `View Task Detail`:
    1. Enter an Entry Id: _
    2. Full detail of the Entry is displayed on screen
    3. Select an Action:
-      1. Select > `Exit`, returns to (`2.`).
+      1. Select > `Exit`, returns to ([`2. Task Entry Listing`](#taskEntryListing)).
       2. Select > `Update Task`, goes to (`3.3`)
       3. Select > `Delete`, goes to (`3.4`)
 
