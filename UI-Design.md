@@ -9,7 +9,7 @@ UI Design for CLI-based UI.
       1. Check if the user's file exists
          1. If not, create it.
       2. Load user data
-      3. Proceed to `2.`
+      3. Proceed to ([`2. Task Entry Listing`](#taskEntryListing)).
 
 ## <a name="taskEntryListing"></a>2. Task Entry Listing
 
