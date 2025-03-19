@@ -24,13 +24,13 @@ UI Design for CLI-based UI.
          2. `In-Progress` -> `Yellow/Orange`
          3. `Done` -> `Green`
 2. Provide user with action options (using `Spectre.Console - Selection`)
-   1. `Add Task` (see 3.1)[#addTask]
-   2. `View Task Detail` (see 3.2)[#viewTaskDetail]
-   3. `Update Task` (see 3.3)[#updateTask]
-   4. `Delete Task` (see 3.4)[#deleteTask]
-   5. `Purge Completed Tasks` (see 3.5)[#purgeCompletedTasks]
-   6. `Log out` (see 3.6)[#logout]
-   7. `Quit` (see 3.7)[#quit]
+   1. `Add Task` [see 3.1](#addTask)
+   2. `View Task Detail` [see 3.2](#viewTaskDetail)
+   3. `Update Task` [see 3.3](#updateTask)
+   4. `Delete Task` [see 3.4](#deleteTask)
+   5. `Purge Completed Tasks` [see 3.5](#purgeCompletedTasks)
+   6. `Log out` [see 3.6](#logOut)
+   7. `Quit` [see 3.7](#quit)
 
 ## 3. User Actions
 
@@ -55,8 +55,8 @@ User: Select > `View Task Detail`:
    2. Full detail of the Entry is displayed on screen
    3. Select an Action:
       1. Select > `Exit`, returns to ([`2. Task Entry Listing`](#taskEntryListing)).
-      2. Select > `Update Task`, goes to (`3.3`)[#updateTask]
-      3. Select > `Delete`, goes to (`3.4`)[#deleteTask]
+      2. Select > `Update Task`, goes to [`3.3`](#updateTask)
+      3. Select > `Delete`, goes to [`3.4`](#deleteTask)
 
 ### <a name="updateTask"></a>3.3: Update Task
 
@@ -103,7 +103,7 @@ User: Select > `Delete Task`:
       2. If `N`
          1. Return to [`2. Task Entry Listing`](#taskEntryListing)
 
-### <a name="purgetCompletedTasks"></a>3.5: Purge Completed Tasks
+### <a name="purgeCompletedTasks"></a>3.5: Purge Completed Tasks
 
 User: Select > `Purse Completed Tasks`:
 
@@ -119,10 +119,11 @@ User: Select > `Purse Completed Tasks`:
 
 User: Select > `Logout`:
 
-   1. Return to ()`1. Application Launch`)[#appLaunch]
+   1. Return to [`1. Application Launch`](#appLaunch)
 
 ### <a name="quit"></a>3.7: Quit
 
 User: Select > `Quit`:
 
    1. Terminates the application.
+
