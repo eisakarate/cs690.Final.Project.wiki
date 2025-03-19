@@ -1,6 +1,6 @@
 UI Design for CLI-based UI.
 
-## 1. Application Launch
+## <a name="appLaunch"></a>1. Application Launch
 
 1. Start up application: `$ Enter User Name or Type "Quit Now" to terminate the application: _`
    1. If `Quit Now` (case insensitive check)
@@ -24,17 +24,17 @@ UI Design for CLI-based UI.
          2. `In-Progress` -> `Yellow/Orange`
          3. `Done` -> `Green`
 2. Provide user with action options (using `Spectre.Console - Selection`)
-   1. `Add Task` (see 3.1)
-   2. `View Task Detail` (see 3.2)
-   3. `Update Task` (see 3.3)
-   4. `Delete Task` (see 3.4)
-   5. `Purge Completed Tasks` (see 3.5)
-   6. `Log out` (see 3.6)
-   7. `Quit` (see 3.7)
+   1. `Add Task` (see 3.1)[#addTask]
+   2. `View Task Detail` (see 3.2)[#viewTaskDetail]
+   3. `Update Task` (see 3.3)[#updateTask]
+   4. `Delete Task` (see 3.4)[#deleteTask]
+   5. `Purge Completed Tasks` (see 3.5)[#purgeCompletedTasks]
+   6. `Log out` (see 3.6)[#logout]
+   7. `Quit` (see 3.7)[#quit]
 
 ## 3. User Actions
 
-### 3.1 Add Task
+### <a name="addTask"></a>3.1 Add Task
 
 User: Select > `Add Task`:
 
@@ -47,7 +47,7 @@ User: Select > `Add Task`:
       1. Status is automatically set to `New`
    7. Return to [`2. Task Entry Listing`](#taskEntryListing)
 
-### 3.2: View Task Detail
+### <a name="viewTaskDetail"></a>3.2: View Task Detail
 
 User: Select > `View Task Detail`:
 
@@ -55,42 +55,42 @@ User: Select > `View Task Detail`:
    2. Full detail of the Entry is displayed on screen
    3. Select an Action:
       1. Select > `Exit`, returns to ([`2. Task Entry Listing`](#taskEntryListing)).
-      2. Select > `Update Task`, goes to (`3.3`)
-      3. Select > `Delete`, goes to (`3.4`)
+      2. Select > `Update Task`, goes to (`3.3`)[#updateTask]
+      3. Select > `Delete`, goes to (`3.4`)[#deleteTask]
 
-### 3.3: Update Task
+### <a name="updateTask"></a>3.3: Update Task
 
 User:  Select > `Update Task`:
 
    1. `$ Enter an Entry Id: _`
-   2. Full detail of the Entry is displayed on screen
+   2. <a name="displayFullDetail"></a>Full detail of the Entry is displayed on screen
    3. Select an attribute to update:
       1. Select > `Flag as In-Progress`
          1. Save data
-         2. Return to step 2 - full detail display above
+         2. Return to [step 2 - full detail display above](#displayFullDetail)
       2. Select > `Flag as Done`
          1. Save data
-         2. Return to step 2 - full detail display above
+         2. Return to [step 2 - full detail display above](#displayFullDetail)
       3. Select > `Update Due Date`
          1. `$ Enter new title: _`
          2. Save data
-         3. Return to step 2 - full detail display above
+         3. Return to [step 2 - full detail display above](#displayFullDetail)
       4. Select > `Update Description`
          1. `$ Enter new Description: _`
          2. Save data
-         3. Return to step 2 - full detail display above
+         3. Return to [step 2 - full detail display above](#displayFullDetail)
       5. Select > `Update Project`
          1. `$ Enter new Project: _`
          2. Save data
-         3. Return to step 2 - full detail display above
+         3. Return to [step 2 - full detail display above](#displayFullDetail)
       6. Select > `Update Material List`
          1. `$ Enter new Material List: _`
          2. Save data
-         3. Return to step 2 - full detail display above
+         3. Return to [step 2 - full detail display above](#displayFullDetail)
       7. Select > `Done`
-         1. Return to step 2 - full detail display above
+         1. Return to [step 2 - full detail display above](#displayFullDetail)
 
-### 3.4: Delete Task
+### <a name="deleteTask"></a>3.4: Delete Task
 
 User: Select > `Delete Task`:
 
@@ -103,7 +103,7 @@ User: Select > `Delete Task`:
       2. If `N`
          1. Return to [`2. Task Entry Listing`](#taskEntryListing)
 
-### 3.5: Purge Completed Tasks
+### <a name="purgetCompletedTasks"></a>3.5: Purge Completed Tasks
 
 User: Select > `Purse Completed Tasks`:
 
@@ -115,13 +115,13 @@ User: Select > `Purse Completed Tasks`:
       2. If `N`
          1. Return to [`2. Task Entry Listing`](#taskEntryListing)
 
-### 3.6: Log out
+### <a name="logOut"></a>3.6: Log out
 
 User: Select > `Logout`:
 
-   1. Return to `1. Application Launch`
+   1. Return to ()`1. Application Launch`)[#appLaunch]
 
-### 3.7: Quit
+### <a name="quit"></a>3.7: Quit
 
 User: Select > `Quit`:
 
