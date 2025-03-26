@@ -22,6 +22,6 @@
   1. The `Purge` feature is not implemented yet (FR 13 - Medium Priority).  This will be completed in Sprint 2
 3. To exit, you can `Logout` or `quit`.
 
-For additional detail, please refer to the [UI Design](https://github.com/eisakarate/cs690.Final.Project/wiki/UI-Design) documentation.
+For additional detail, please refer to the [User Documentation](https://github.com/eisakarate/cs690.Final.Project/wiki/User-Documentation) documentation.
 
 Enjoy!
