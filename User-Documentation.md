@@ -17,6 +17,9 @@ After starting up the application, you will be prompted to login.  You can enter
 
 Your registered tasks will be displayed here (if you have them).
 
+_Task Entry Listing_
+![Task Listing](https://github.com/user-attachments/assets/0e284482-6280-4a89-809b-da5f6867aa94)
+
 From here, you can choose to perform your activities:
 
 - Add Task
@@ -27,6 +30,7 @@ From here, you can choose to perform your activities:
 - Log out
 - Quit
 
+_Options!_
 ![Activity Options](https://github.com/user-attachments/assets/986bacb1-30dd-4340-9e69-beb1eb01548b)
 
 ### Adding a Task
