@@ -27,6 +27,8 @@ From here, you can choose to perform your activities:
 - Log out
 - Quit
 
+![Activity Options](https://github.com/user-attachments/assets/986bacb1-30dd-4340-9e69-beb1eb01548b)
+
 ### Adding a Task
 
 You've selected to "Add Task".  The application is setup to be wizard like and will prompt you through each key data elements one by one. 
