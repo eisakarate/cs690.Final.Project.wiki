@@ -72,9 +72,10 @@ User:  Select > `Update Task`:
          1. Save data
          2. Return to [step 2 - full detail display above](#displayFullDetail)
       3. Select > `Update Due Date`
-         1. `$ Enter new title: _`
-         2. Save data
-         3. Return to [step 2 - full detail display above](#displayFullDetail)
+         1. `$ Enter new Due Date (mm/dd/yyyy): _`
+         2. `$ Enter new Due TIme (hh:mm): _`
+         3. Save data
+         4. Return to [step 2 - full detail display above](#displayFullDetail)
       4. Select > `Update Description`
          1. `$ Enter new Description: _`
          2. Save data
