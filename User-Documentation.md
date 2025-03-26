@@ -61,6 +61,7 @@ You can view all the fields of the task through this option.
     3. Go back to the Main page.
 
 _Task Detail View_
+
 ![Task Detail View](https://github.com/user-attachments/assets/beeb1462-5a9f-4bb4-ab72-60da52f38f4e)
 
 ### Updating a Task
