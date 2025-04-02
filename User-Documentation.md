@@ -11,27 +11,31 @@ After starting up the application, you will be prompted to login.  You can enter
 1. If it's your first time logging in, the application will create an account file for you.
 2. If you've logged in before, the application will load the account data from the file stored locally.
 
-![Login Page](https://github.com/user-attachments/assets/1bb3db2f-3127-4181-8aa8-dc2fd6911d45)
+![Login Page](https://github.com/user-attachments/assets/2dbae878-1cf6-4119-98de-973b03d4dc08)
 
 ### Main page: Task Entry Listing
 
 Your registered tasks will be displayed here (if you have them).
 
 _Task Entry Listing_
-![Task Listing](https://github.com/user-attachments/assets/0e284482-6280-4a89-809b-da5f6867aa94)
+
+![Task Listing](https://github.com/user-attachments/assets/553df065-cde3-425f-bae9-e4520f5dcc77)
+
 
 From here, you can choose to perform your activities:
 
 - Add Task
-- View Task Detail
-- Update Task
 - Delete Task
 - Purge Completed Tasks (Not implemented until Sprint 1)
+- Sort Task View
+- Update Task
+- View Task Detail
 - Log out
 - Quit
 
 _Options!_
-![Activity Options](https://github.com/user-attachments/assets/986bacb1-30dd-4340-9e69-beb1eb01548b)
+
+![Activity Options](https://github.com/user-attachments/assets/2a355da7-2883-4c09-9c0c-5d64e652cc35)
 
 ### Adding a Task
 
