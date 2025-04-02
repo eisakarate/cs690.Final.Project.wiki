@@ -11,7 +11,7 @@ After starting up the application, you will be prompted to login.  You can enter
 1. If it's your first time logging in, the application will create an account file for you.
 2. If you've logged in before, the application will load the account data from the file stored locally.
 
-![Login Page](https://github.com/user-attachments/assets/2dbae878-1cf6-4119-98de-973b03d4dc08)
+![Login Page](https://github.com/user-attachments/assets/ab24792e-089f-43d0-87e4-72018a7df4a3)
 
 ### Main page: Task Entry Listing
 
