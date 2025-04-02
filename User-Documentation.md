@@ -19,7 +19,7 @@ Your registered tasks will be displayed here (if you have them).
 
 _Task Entry Listing_
 
-![Task Listing](https://github.com/user-attachments/assets/553df065-cde3-425f-bae9-e4520f5dcc77)
+![Task Listing](https://github.com/user-attachments/assets/fe02e78f-e392-474f-8428-c36bcf841e85)
 
 
 From here, you can choose to perform your activities:
