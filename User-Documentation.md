@@ -25,17 +25,16 @@ _Task Entry Listing_
 From here, you can choose to perform your activities:
 
 - Add Task
+- View Task Detail
+- Update Task
 - Delete Task
 - Purge Completed Tasks (Not implemented until Sprint 1)
-- Sort Task View
-- Update Task
-- View Task Detail
 - Log out
 - Quit
 
 _Options!_
 
-![Activity Options](https://github.com/user-attachments/assets/2a355da7-2883-4c09-9c0c-5d64e652cc35)
+![Activity Options](https://github.com/user-attachments/assets/986bacb1-30dd-4340-9e69-beb1eb01548b)
 
 ### Adding a Task
 
