@@ -1,5 +1,3 @@
-# Future Enhancement Recommendations
-
 The current project is in a nascent stage and would greatly benefit from future enhancements.
 
 ## Recommended Future Enhancements:
