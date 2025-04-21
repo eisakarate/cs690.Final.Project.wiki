@@ -58,16 +58,16 @@ This repository is configured to automatically execute Unit Tests and Coverage S
 
 The application is organized into four projects:
 
-- `TaskTracker`
+- [`TaskTracker`](#TaskTracker)
   - The main application.  UI application flow is implemented in this project.
-- `TaskTracker.Models`
-  - Contains models (i.e., classes used to hold data) for the `User` (i.e., `UserModel`) and their `Tasks` (i.e., `TaskEntries`).
-- `TaskTracker.Processors`
+- [`TaskTracker.Models`](#TaskTrackerModels)
+  - Contains models (i.e., classes used to hold data) for the `User` (i.e., [`UserModel`](#userModel)) and their `Tasks` (i.e., [`TaskEntries`](#taskEntry)).
+- [`TaskTracker.Processors`](#TaskTrackerProcessors)
   - Contains business logics (i.e., internal operations) of the application, including IO operations and Model-based operations.
-- `TaskTracker.Test`
+- [`TaskTracker.Test`](#TaskTrackerTest)
   - Contains all the unit tests.
 
-### Project: TaskTracker
+### Project: TaskTracker<a id="TaskTracker"></a>
 
 Contains the main application and associated UI application flow control code are implemented therein.
 
@@ -92,9 +92,9 @@ Contains the main application and associated UI application flow control code ar
 - `userActions.cs`
   - Implements major user actions, including Sort, Add, Logout, and Quit:
 
-### Project: TaskTracker.Models
+### Project: TaskTracker.Models<a id="TaskTrackerModels"></a>
 
-Contains the models (data storage classes) along with a few enum definitions relevant to the models.
+Contains the models (data storage classes) along with a few `enum` definitions relevant to the models.
 
 - `TaskEntry.cs`
   - Contains the Task Entry class use to store a task's information, such as Title, Due Date, Status, etc..
@@ -106,7 +106,7 @@ Contains the models (data storage classes) along with a few enum definitions rel
 - Enum: `TaskEntryStatus.cs`
   - Contains enum definition for the Status.
 
-#### Class: Task Entry
+#### Class: Task Entry<a id="taskEntry"></a>
 
 Task Entry (`TaskEntry`) class is used in the application to house a registered Task.  
 
@@ -136,7 +136,7 @@ A few additional implementations are provided to aid searching, filtering, and r
   - `bool IsOverdue`
     - Returns `true` is `today` is after`DueDate`, otherwise returns `false`.
 
-#### Class: User Model
+#### Class: User Model<a id="userModel"></a>
 
 A main data storage class, functioning as a Session state.  Properties are:
 
@@ -149,7 +149,7 @@ The `UserModel` instance is declared as a `static` field `CurrentUser` in `TaskT
 
 Note: If a user attempts to login while an instance of `UserModel` exists, the login process will throw an exception.
 
-### Project: TaskTracker.Processors
+### Project: TaskTracker.Processors<a id="TaskTrackerProcessors"></a>
 
 This project contains most of the application flow implementations:
 
@@ -194,6 +194,6 @@ Logout process:
 
 Future development to login process should be implemented here.
 
-### Project: TaskTracker.Test
+### Project: TaskTracker.Test<a id="TaskTrackerTest"></a>
 
 Contains unit tests.  See [`Unit Tests`](#unitTests) for details.
