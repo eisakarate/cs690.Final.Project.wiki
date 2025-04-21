@@ -1,5 +1,3 @@
-# Developer Documentation
-
 ## Technologies Needed : For Visual Studio Code
 
 This documentation assumes that you are developing using `Visual Studio Code` via cloned repository or through GitHub Codeespace.  Visual Studio Community, Professional, and Enterprise editions are not in scope of this documentation.
