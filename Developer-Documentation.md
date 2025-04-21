@@ -78,9 +78,21 @@ Contains the main application and associated UI application flow control code ar
 - `Program.cs`
   - The main use to startup the application.  Contains the initial welcome screen implementation (`showWelcomePage()`) and the login prompt (`promptForLogin()`).
 - `mainLandingPage.cs`
+  - Contains methods for facilitate operations for the Main page including:
+    - Display the render of currently registered Tasks
+    - Display of user action options and calling the appropriate actions
 - `userActions.TaskOperations.cs`
+  - Wires up Task-Entry related operations (actual implementations are provided in `TaskTracker.Processors` project):
+    - Purge Tasks
+    - Delete Task Item
+    - Delete Task
+    - View Task Detail
 - `userActions.UpdateTaskOperations.cs`
+  - Wires up Task Entry property update operations:
+    - Implementations provided wires up user responses to Task Entry properties.
+    - Add additional code there when new properties are added to the `Task Entry` class.    
 - `userActions.cs`
+  - Implements major user actions, including Sort, Add, Logout, and Quit:
 
 ### Project: TaskTracker.Models
 
