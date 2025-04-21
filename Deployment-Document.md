@@ -19,7 +19,6 @@
 
 1. Application will automatically create a profile file for you, when you log into the application.
 2. From the main dialog, please choose a desired activity (Add, Delete, Update).
-    1. The `Purge` feature is not implemented yet (FR 13 - Medium Priority).  This will be completed in Sprint 2
 3. To exit, you can `Logout` or `quit`.
 
 For additional detail, please refer to the [User Documentation](https://github.com/eisakarate/cs690.Final.Project/wiki/User-Documentation-(for-Version-2.0.0)) documentation.
