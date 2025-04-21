@@ -2,8 +2,8 @@
 
 ### Step 1: Downloading
 
-1. Please go to the latest release (https://github.com/eisakarate/cs690.Final.Project/releases/tag/v1.0.0)
-2. Download the enclosed zip file, [TaskTrackerApplication.zip ](https://github.com/eisakarate/cs690.Final.Project/releases/download/v1.0.0/TaskTrackerApplication.zip)
+1. Please go to the latest release (https://github.com/eisakarate/cs690.Final.Project/releases/tag/v2.0.0)
+2. Download the enclosed zip file, [TaskTrackerApplication.zip ](https://github.com/eisakarate/cs690.Final.Project/releases/download/v2.0.0/TaskTrackerVersion2.0.0.zip)
 3. Unpack the zip file to an appropriate location
 
 ### Step 2: Running the application 
