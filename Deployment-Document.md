@@ -21,6 +21,6 @@
 2. From the main dialog, please choose a desired activity (Add, Delete, Update).
 3. To exit, you can `Logout` or `quit`.
 
-For additional detail, please refer to the [User Documentation](https://github.com/eisakarate/cs690.Final.Project/wiki/User-Documentation-(for-Version-2.0.0)) documentation.
+For additional detail, please refer to the [User Documentation](https://github.com/eisakarate/cs690.Final.Project/wiki/User-Documentation).
 
 Enjoy!
